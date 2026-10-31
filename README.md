@@ -1,4 +1,4 @@
-## 2026.09.30 最佳产品🔝:i-have-adhd
+## 2026.10.31 最佳产品🔝:AnyPS5
 
 <h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">关注社区</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
@@ -9,372 +9,381 @@
 - **喜欢分享&关注开源, +微信: open_github**
 
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.08.31-2026.09.29 月榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.10.01-2026.10.30 月榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 
 | 排名        |  项目名          | 当前Star⭐         | 上月Star增长量   |
 |------------|---------------|---------------- |-------------|
-| 1 |  [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)| 52.1k | 🔺27516 |
-| 2 |  [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)| 28.5k | 🔺24592 |
-| 3 |  [alibaba/open-code-review](https://github.com/alibaba/open-code-review)| 42.6k | 🔺21095 |
-| 4 |  [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)| 23.1k | 🔺16211 |
-| 5 |  [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast)| 21.4k | 🔺16005 |
-| 6 |  [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)| 39.5k | 🔺15757 |
-| 7 |  [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)| 42.6k | 🔺14949 |
-| 8 |  [blader/humanizer](https://github.com/blader/humanizer)| 52.9k | 🔺12595 |
-| 9 |  [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)| 33.7k | 🔺12591 |
-| 10 |  [basecamp/omarchy](https://github.com/basecamp/omarchy)| 43.6k | 🔺11704 |
-| 11 |  [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)| 86.2k | 🔺10602 |
-| 12 |  [JustVugg/colibri](https://github.com/JustVugg/colibri)| 38.4k | 🔺10971 |
-| 13 |  [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)| 122.4k | 🔺979 |
-| 14 |  [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)| 22.1k | 🔺10241 |
-| 15 |  [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)| 71.4k | 🔺721 |
-| 16 |  [Tencent/WeKnora](https://github.com/Tencent/WeKnora)| 31.2k | 🔺10164 |
-| 17 |  [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)| 69.3k | 🔺2125 |
-| 18 |  [hypit-ai/hypit](https://github.com/hypit-ai/hypit)| 17.5k | 🔺9256 |
-| 19 |  [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book)| 51.7k | 🔺9237 |
-| 20 |  [usestrix/strix](https://github.com/usestrix/strix)| 65.6k | 🔺7045 |
-| 21 |  [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)| 38.7k | 🔺9167 |
-| 22 |  [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)| 52.1k | 🔺27516 |
-| 23 |  [emilkowalski/skills](https://github.com/emilkowalski/skills)| 41.9k | 🔺9096 |
-| 24 |  [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover)| 23.1k | 🔺4575 |
-| 25 |  [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer)| 29.9k | 🔺9028 |
-| 26 |  [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)| 91.2k | 🔺10241 |
-| 27 |  [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)| 29.6k | 🔺8975 |
-| 28 |  [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)| 21.4k | 🔺2784 |
-| 29 |  [ogulcancelik/herdr](https://github.com/ogulcancelik/herdr)| 41.4k | 🔺8861 |
-| 30 |  [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)| 33.7k | 🔺12591 |
-| 31 |  [anywhere-labs/deepseek-harness-desktop](https://github.com/anywhere-labs/deepseek-harness-desktop)| 29.5k | 🔺8809 |
-| 32 |  [ogulcancelik/herdr](https://github.com/ogulcancelik/herdr)| 41.4k | 🔺8861 |
-| 33 |  [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)| 54.2k | 🔺8509 |
-| 34 |  [emilkowalski/skills](https://github.com/emilkowalski/skills)| 41.9k | 🔺9096 |
-| 35 |  [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search)| 44.5k | 🔺8170 |
-| 36 |  [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)| 155.3k | 🔺7112 |
-| 37 |  [every-app/open-seo](https://github.com/every-app/open-seo)| 21.7k | 🔺8141 |
-| 38 |  [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)| 61.9k | 🔺10786 |
-| 39 |  [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)| 33k | 🔺7175 |
-| 40 |  [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)| 17.3k | 🔺4354 |
-| 41 |  [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)| 57k | 🔺6560 |
-| 42 |  [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search)| 44.5k | 🔺8170 |
-| 43 |  [dream-num/univer](https://github.com/dream-num/univer)| 21.8k | 🔺6450 |
-| 44 |  [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)| 99.9k | 🔺3572 |
-| 45 |  [browser-use/video-use](https://github.com/browser-use/video-use)| 27.6k | 🔺6202 |
-| 46 |  [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer)| 29.9k | 🔺9028 |
-| 47 |  [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)| 49.9k | 🔺6063 |
-| 48 |  [koala73/worldmonitor](https://github.com/koala73/worldmonitor)| 87.6k | 🔺3282 |
-| 49 |  [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)| 56.2k | 🔺5959 |
+| 1 |  [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)| 49.8k | 🔺46261 |
+| 2 |  [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)| 46.5k | 🔺41490 |
+| 3 |  [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)| 53.9k | 🔺32278 |
+| 4 |  [storytold/artcraft](https://github.com/storytold/artcraft)| 37.8k | 🔺30265 |
+| 5 |  [feder-cr/dots](https://github.com/feder-cr/dots)| 32.3k | 🔺29959 |
+| 6 |  [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)| 23k | 🔺19820 |
+| 7 |  [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)| 44.6k | 🔺14381 |
+| 8 |  [storytold/wordcraft](https://github.com/storytold/wordcraft)| 16.7k | 🔺13615 |
+| 9 |  [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)| 17.7k | 🔺13574 |
+| 10 |  [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)| 24.5k | 🔺12539 |
+| 11 |  [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)| 51.6k | 🔺11120 |
+| 12 |  [emilkowalski/skills](https://github.com/emilkowalski/skills)| 51.9k | 🔺10761 |
+| 13 |  [hypit-ai/hypit](https://github.com/hypit-ai/hypit)| 26.8k | 🔺10450 |
+| 14 |  [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell)| 20.8k | 🔺10284 |
+| 15 |  [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)| 34.7k | 🔺10232 |
+| 16 |  [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)| 31.2k | 🔺9874 |
+| 17 |  [tester-army/e2e](https://github.com/tester-army/e2e)| 12.3k | 🔺9362 |
+| 18 |  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)| 32.6k | 🔺9103 |
+| 19 |  [mksglu/context-mode](https://github.com/mksglu/context-mode)| 32.9k | 🔺8872 |
+| 20 |  [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)| 55.4k | 🔺8749 |
+| 21 |  [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)| 34k | 🔺8401 |
+| 22 |  [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)| 59.5k | 🔺8319 |
+| 23 |  [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)| 24.3k | 🔺7952 |
+| 24 |  [alibaba/open-code-review](https://github.com/alibaba/open-code-review)| 49.1k | 🔺7855 |
+| 25 |  [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)| 32.8k | 🔺7845 |
+| 26 |  [openai/math](https://github.com/openai/math)| 17.1k | 🔺7825 |
+| 27 |  [JustVugg/colibri](https://github.com/JustVugg/colibri)| 45.2k | 🔺7537 |
+| 28 |  [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)| 57.8k | 🔺7297 |
+| 29 |  [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder)| 9.2k | 🔺7149 |
+| 30 |  [TencentCloud/Octop](https://github.com/TencentCloud/Octop)| 11.4k | 🔺6428 |
 
 **注**: 数据统计来源:https://discoverhub.cn/trend/github/rank?type=6
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.08.31-2026.09.29 月榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.10.01-2026.10.30 月榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
-## 1.编码智能体简洁输出技能:i-have-adhd 52.1k⭐
-![](https://discoverhub.cn/image/product/20260901/732abdd8-5f20-4fde-bca7-979a17a3e4ff.png)
-- **产品地址**：[https://github.com/ayghri/i-have-adhd](https://discoverhub.cn/product/detail/01KY60XCQ544FEXDT74J8QMVE3)
-- **产品介绍**：适配编码智能体的专用技能，优化智能体输出逻辑，避免答案冗长掩埋关键信息，输出结构简洁清晰，适配碎片化快速阅读场景。
-- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[技能库](https://discoverhub.cn/category/01KKXF1CWH6Q8D4K3WDXE9SGZQ)] [[编程助手](https://discoverhub.cn/category/01KF164G8S4BGCH5G8Y0GA48P0)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[代码生成](https://discoverhub.cn/category/01KH3CTWNPX255SB5QAQDCHY0C)] 
-- **产品外站**：[[github](https://github.com/ayghri/i-have-adhd)] 
-- **Github地址**：[https://github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
-- **Github数据**：star:**52.1k** watch:**160** fork:**3.0k** pr:**169** issue:**74** release:**0**
-- **近期趋势**：周增长: **1.9k**⭐ (+3%)	 月增长: **27.5k**⭐ (+111%)
-- **开源时间**：2026-05-14
-## 2.Laya 开发工具库:laya 28.5k⭐
-![](https://discoverhub.cn/image/product/20260921/09c64a01-a72b-48e8-9bc3-7162f28c7eb8.png)
-- **产品地址**：[https://github.com/NandhaKishorM/laya](https://discoverhub.cn/product/detail/01M30GRH18SA2T79MB1P68FAM6)
-- **产品介绍**：开源项目 Laya，提供便捷开发相关能力，可助力开发者快速搭建应用，简化开发流程。
-- **产品分类**：[[后端](https://discoverhub.cn/category/01KH0QH92089J6HKHC3PJX458M)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[API](https://discoverhub.cn/category/01KH3EYBJ17K1NKGHFQCX55RPY)] [[软件开发](https://discoverhub.cn/category/01HEA0TP66CP622JTPCJSHFCGX)] 
-- **产品外站**：[[github](https://github.com/NandhaKishorM/laya)] 
-- **Github地址**：[https://github.com/NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)
-- **Github数据**：star:**28.5k** watch:**110** fork:**2.5k** pr:**532** issue:**144** release:**25**
-- **近期趋势**：周增长: **12.5k**⭐ (+78%)	 月增长: **24.6k**⭐
-- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2026-09-18
-## 3.混合架构代码审查工具:open-code-review 42.6k⭐
-![](https://discoverhub.cn/image/product/20260725/0650c7ee-7ee7-47bc-9c52-de0270a4114c.png)
-- **产品地址**：[https://open-codereview.ai](https://discoverhub.cn/product/detail/01KYB5PW1C5E9Y05FNMGS5F7PT)
-- **产品介绍**：免费开源代码评审工具，经阿里大规模业务场景验证，采用固定流水线加大模型智能体混合架构，支持精准逐行注释，内置微调安全规则集，可检测空指针、线程安全、XSS、SQL注入等漏洞，兼容OpenAI、Anthropic大模型。
-- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[代码生成](https://discoverhub.cn/category/01KH3CTWNPX255SB5QAQDCHY0C)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[open source](https://discoverhub.cn/category/01KH3FD5M2J19DNBNHNKGCE4CS)] 
-- **产品外站**：[[github](https://github.com/alibaba/open-code-review)] 
-- **Github地址**：[https://github.com/alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-- **Github数据**：star:**42.6k** watch:**132** fork:**3.1k** pr:**978** issue:**502** release:**135**
-- **近期趋势**：周增长: **2.9k**⭐ (+7%)	 月增长: **21.1k**⭐ (+98%)
-- **主要语言**：[Go](https://github.com/search?q=language:Go&type=repositories)
-- **开源时间**：2026-05-18
-## 4.编码智能体安全审计技能包:security-audit-skill 23.1k⭐
+## 1.PS5 程序跨平台移植工具:AnyPS5 49.8k⭐
+![](https://discoverhub.cn/image/product/20261008/51458195-6d2d-423d-bfad-da033cdb01c8.png)
+- **产品地址**：[https://discord.gg/BHFztBPUe](https://discoverhub.cn/product/detail/01M478570D7K09SX99VQYMPVZN)
+- **产品介绍**：实现 PS5 可执行程序自动移植至 Linux、Windows 系统，简化游戏程序跨平台适配工作。
+- **产品分类**：[[游戏平台](https://discoverhub.cn/category/01KH3Y7WG8HCJJHSG1RS9CM927)] [[应用软件](https://discoverhub.cn/category/01KH0QH93JS5YA8S2R2AA5HYNC)] [[经典游戏](https://discoverhub.cn/category/01H0KWJ1ZEYQJ03NMF7PW1E4Z5)] [[桌面应用](https://discoverhub.cn/category/01HAXG82J63WF6XXEZCTDD71AP)] 
+- **产品外站**：[[github](https://github.com/boykopovar/AnyPS5)] 
+- **Github地址**：[https://github.com/boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)
+- **Github数据**：star:**49.8k** watch:**410** fork:**4.7k** pr:**11.8k** issue:**1.3k** release:**4**
+- **近期趋势**：周增长: **2.5k**⭐ (+5%)	 月增长: **46.3k**⭐
+- **主要语言**：[C++](https://github.com/search?q=language:C++&type=repositories)
+- **开源时间**：2026-08-04
+## 2.电视远程精简美化工具:cleanyourtv 46.5k⭐
+![](https://discoverhub.cn/image/product/20261021/d825f584-95ed-4a4a-8bbb-7267dbe5c186.png)
+- **产品地址**：[https://cleanyour.tv](https://discoverhub.cn/product/detail/01M5B69DMDG9K2TY26A3KYAGFQ)
+- **产品介绍**：通过无线网络对 Android/Google TV 去臃肿卸载垃圾应用，打造类似 Apple TV 风格简洁电视主界面。
+- **产品分类**：[[自动化效率](https://discoverhub.cn/category/01KH0YHWSQH5F2908Z8C4B6VV4)] [[应用软件](https://discoverhub.cn/category/01KH0QH93JS5YA8S2R2AA5HYNC)] [[自动化工具](https://discoverhub.cn/category/01H5GR5RQG06M3X62S6WRT8TWZ)] [[Android](https://discoverhub.cn/category/01KH3FGD07M01F5R92PTC8N9NE)] 
+- **产品外站**：[[github](https://github.com/Gathin23/cleanyourtv)] 
+- **Github地址**：[https://github.com/Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)
+- **Github数据**：star:**46.5k** watch:**124** fork:**5.7k** pr:**2.2k** issue:**409** release:**10**
+- **近期趋势**：周增长: **19.1k**⭐ (+69%)	 月增长: **41.5k**⭐
+- **主要语言**：[Java](https://github.com/search?q=language:Java&type=repositories)
+- **开源时间**：2026-10-17
+## 3.编码智能体安全审计技能包:security-audit-skill 53.9k⭐
 ![](https://discoverhub.cn/image/product/20260918/2a702ac8-730f-4469-a43c-6936b042b663.png)
 - **产品地址**：[https://github.com/cloudflare/security-audit-skill](https://discoverhub.cn/product/detail/01M2RX074TGY2DEGJTM1C9NXFS)
 - **产品介绍**：面向编码智能体的安全审计技能，执行多阶段安全检测，输出经过独立核验、机器可读取的安全审计结果报告
 - **产品分类**：[[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[安全工具](https://discoverhub.cn/category/01KH0YHWVN33CX0RNEXSVDW9ZZ)] [[能力插件](https://discoverhub.cn/category/01KGE33EB6WP2TRT22J0V4FHQ0)] [[安全防护](https://discoverhub.cn/category/01KKXG5R7WPYAQSVDRQGG5WM6R)] 
 - **产品外站**：[[github](https://github.com/cloudflare/security-audit-skill)] 
 - **Github地址**：[https://github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
-- **Github数据**：star:**23.1k** watch:**83** fork:**1.4k** pr:**39** issue:**22** release:**0**
-- **近期趋势**：周增长: **3.1k**⭐ (+15%)	 月增长: **16.2k**⭐
+- **Github数据**：star:**53.9k** watch:**205** fork:**3.5k** pr:**76** issue:**43** release:**0**
+- **近期趋势**：周增长: **12.2k**⭐ (+29%)	 月增长: **32.3k**⭐ (+149%)
 - **主要语言**：[JavaScript](https://github.com/search?q=language:JavaScript&type=repositories)
 - **开源时间**：2026-06-18
-## 5.高速浏览器智能操作工具:jev-ultrafast 21.4k⭐
-![](https://discoverhub.cn/image/product/20260920/4d9db24b-768b-4c6a-824f-55f511950963.png)
-- **产品地址**：[https://browser-use.com](https://discoverhub.cn/product/detail/01M2VBZ4JM6GVNEZA2G2JYDKC3)
-- **产品介绍**：主打超高运行速度，实现 AI 驱动浏览器操作，高效完成各类网页任务，提升自动化执行效率。
-- **产品分类**：[[自主智能体](https://discoverhub.cn/category/01KH3BSDDJY6WH9BYW1YQSV2MW)] [[前端](https://discoverhub.cn/category/01KH0QH8HDVKQWWPV6TJDQ22ZP)] [[网页采集](https://discoverhub.cn/category/01KKXEWKSZ6D4Q34PSA9T0R9F8)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] 
-- **产品外站**：[[github](https://github.com/browser-use/jev-ultrafast)] 
-- **Github地址**：[https://github.com/browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast)
-- **Github数据**：star:**21.4k** watch:**52** fork:**1.5k** pr:**139** issue:**38** release:**0**
-- **近期趋势**：周增长: **3.5k**⭐ (+19%)	 月增长: **16.0k**⭐
+## 4.创意创作引擎:artcraft 37.8k⭐
+![](https://discoverhub.cn/image/product/20261012/760baa89-5b0a-479c-a179-5b3089773751.png)
+- **产品地址**：[https://getartcraft.com](https://discoverhub.cn/product/detail/01M4HHR11D6793MDDC2YR92WP4)
+- **产品介绍**：面向艺术家、设计师与影视创作者的创作引擎，辅助构思制作，打造富有创意的视觉内容作品。
+- **产品分类**：[[创意设计](https://discoverhub.cn/category/01KH0WR2CS23XEXD7TWCAPQ5HS)] [[图像设计](https://discoverhub.cn/category/01KH0X8Y44XPMRHPK980M7AZVE)] [[设计工具](https://discoverhub.cn/category/01KH3F6JD047AST132GBCVNMX8)] [[文生图](https://discoverhub.cn/category/01KF16BCNDHMMDMJWJY3TT67B7)] 
+- **产品外站**：[[github](https://github.com/storytold/artcraft)] [[linkedin](https://www.linkedin.com/company/artcraft-ai)] [[youtube](https://www.youtube.com/@OfficialArtCraftStudios)] [[discord](https://discord.gg/artcraft)] [[twitter](https://x.com/get_artcraft)] 
+- **Github地址**：[https://github.com/storytold/artcraft](https://github.com/storytold/artcraft)
+- **Github数据**：star:**37.8k** watch:**217** fork:**6.0k** pr:**2.0k** issue:**623** release:**28**
+- **近期趋势**：周增长: **1.9k**⭐ (+5%)	 月增长: **30.3k**⭐
+- **主要语言**：[Rust](https://github.com/search?q=language:Rust&type=repositories)
+- **开源时间**：2022-04-01
+## 5.带独立浏览器网页 AI 智能体:dots 32.3k⭐
+![](https://discoverhub.cn/image/product/20261008/e615d654-bc6b-49d1-846d-63818821495c.png)
+- **产品地址**：[https://github.com/feder-cr/dots](https://discoverhub.cn/product/detail/01M3WV4FSC7TP6SQK0FPQK0WX9)
+- **产品介绍**：开源网页智能体，内置独立浏览器环境，能够访问网页，规避网站拦截限制。
+- **产品分类**：[[多智能体协作](https://discoverhub.cn/category/01KH3BSDBXPC419FT7P6PAK6YG)] [[前端](https://discoverhub.cn/category/01KH0QH8HDVKQWWPV6TJDQ22ZP)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[网页采集](https://discoverhub.cn/category/01KKXEWKSZ6D4Q34PSA9T0R9F8)] 
+- **产品外站**：[[github](https://github.com/feder-cr/dots)] 
+- **Github地址**：[https://github.com/feder-cr/invisible_dots](https://github.com/feder-cr/invisible_dots)
+- **Github数据**：star:**32.3k** watch:**185** fork:**4.7k** pr:**630** issue:**699** release:**20**
+- **近期趋势**：	 月增长: **30.0k**⭐
 - **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2026-09-17
-## 6.多代理交互式课堂沉浸式学习系统:OpenMAIC 39.5k⭐
-![](https://discoverhub.cn/image/product/20260901/f310be55-89c1-4139-a8ef-679f2c88ff38.png)
-- **产品地址**：[https://github.com/THU-MAIC/OpenMAIC](https://discoverhub.cn/product/detail/01M1BGA3W08B4D7H6185EQ1G06)
-- **产品介绍**：开源多Agent交互式课堂项目，一键启动沉浸式多智能体学习场景，丰富课堂交互，带来新颖的AI辅助学习体验。
-- **产品分类**：[[多智能体协作](https://discoverhub.cn/category/01KH3BSDBXPC419FT7P6PAK6YG)] [[学习社区](https://discoverhub.cn/category/01KH2STTVY3EQPG7FEF5GG4Z2W)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[在线课程](https://discoverhub.cn/category/01H4YV5TPNWD1S2XAF9VKER728)] 
-- **产品外站**：[[github](https://github.com/THU-MAIC/OpenMAIC)] 
-- **Github地址**：[https://github.com/THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
-- **Github数据**：star:**39.5k** watch:**180** fork:**6.1k** pr:**997** issue:**665** release:**15**
-- **近期趋势**：周增长: **951**⭐ (+2%)	 月增长: **15.8k**⭐
-- **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
-- **开源时间**：2026-03-11
-## 7.AI 智能体长效记忆系统:hindsight 42.6k⭐
-![](https://discoverhub.cn/image/product/20260928/b4e3d7c9-4907-45c9-a69c-8e728ea0ceae.png)
-- **产品地址**：[https://hindsight.vectorize.io/](https://discoverhub.cn/product/detail/01M3JMZPBGE5CQ2GJ89QKKBN4V)
-- **产品介绍**：专为 AI 智能体设计记忆系统，融合多策略检索，自动整合事实形成观察记忆，解决会话间信息遗忘问题。
-- **产品分类**：[[智能体应用](https://discoverhub.cn/category/01KH3BSD3EK45V17NMYZ57QXBJ)] [[AI检索](https://discoverhub.cn/category/01KER5HWGFN14BYVQ85W7HXZB4)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[知识管理](https://discoverhub.cn/category/01KF15ZBXGJ6949N0NEHZRWK05)] 
-- **产品外站**：[[github](https://github.com/vectorize-io/hindsight)] 
-- **Github地址**：[https://github.com/vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
-- **Github数据**：star:**42.6k** watch:**91** fork:**5.8k** pr:**3.6k** issue:**1.3k** release:**71**
-- **近期趋势**： 周增长: **14.9k**⭐	 月增长: **14.9k**⭐
-- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2025-10-30
-## 8.humanizer 52.9k⭐
-- **产品地址**：[https://skills.sh/blader/humanizer](https://discoverhub.cn/product/detail/01M3QSRVBMCAXS0VWPNEKB8DEZ)
-- **产品介绍**：Agent skill that removes signs of AI-generated writing from text
-- **产品外站**：[[github](https://github.com/blader/humanizer)] 
-- **Github地址**：[https://github.com/blader/humanizer](https://github.com/blader/humanizer)
-- **Github数据**：star:**52.9k** watch:**252** fork:**4.2k** pr:**182** issue:**116** release:**6**
-- **近期趋势**：周增长: **1.5k**⭐ (+2%)	 月增长: **12.6k**⭐
-- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2026-01-18
-## 9.工业级图像提示词引擎模板库:awesome-gpt-image-2 33.7k⭐
-![](https://discoverhub.cn/image/product/20260825/734a475c-9eb1-4e09-8a01-ba979a598ac2.png)
-- **产品地址**：[https://gpt-image2.canghe.ai](https://discoverhub.cn/product/detail/01M0V3EYWQ0FB9KK7R9H7HTG4W)
-- **产品介绍**：GPT‑Image2 提示词引擎与模板库，拥有 530 + 逆向案例、20 余套工业模板，沉淀可复用绘图技能，持续迭代更新。
-- **产品分类**：[[AI图像](https://discoverhub.cn/category/01KER5E4VHNJVY1BK6XB7CBRHX)] [[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[文生图](https://discoverhub.cn/category/01KF16BCNDHMMDMJWJY3TT67B7)] [[技能编排](https://discoverhub.cn/category/01KKXF1CWPJ59X1D1T7AB15RVQ)] 
-- **产品外站**：[[github](https://github.com/freestylefly/awesome-gpt-image-2)] 
-- **Github地址**：[https://github.com/freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-- **Github数据**：star:**33.7k** watch:**137** fork:**3.2k** pr:**21** issue:**18** release:**0**
-- **近期趋势**：周增长: **470**⭐ (+1%)	 月增长: **12.6k**⭐ (+59%)
+- **开源时间**：2024-08-04
+## 6.机械结构 SVG 绘图技能:anatomy 23.0k⭐
+![](https://discoverhub.cn/image/product/20261012/863ab6c6-e814-429e-9e6a-7973599c139e.png)
+- **产品地址**：[https://skills.wheresryan.sh/anatomy](https://discoverhub.cn/product/detail/01M4PK3MZEGESVEWVRG1K96CDE)
+- **产品介绍**：Claude Code 技能，将技术构思转为交互式等距机械图，支持 SVG、WebGL 着色器与 3D 效果，用于文档。
+- **产品分类**：[[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[3D与动画](https://discoverhub.cn/category/01KH0X3V85R862ZG3WKA17ZZRW)] [[能力插件](https://discoverhub.cn/category/01KGE33EB6WP2TRT22J0V4FHQ0)] [[3D可视化](https://discoverhub.cn/category/01H0KWHGGH58YK7JT06AY000TW)] 
+- **产品外站**：[[github](https://github.com/wheresryan22/anatomy)] 
+- **Github地址**：[https://github.com/wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)
+- **Github数据**：star:**23.0k** watch:**61** fork:**1.9k** pr:**127** issue:**19** release:**2**
+- **近期趋势**：周增长: **3.3k**⭐ (+17%)	 月增长: **19.8k**⭐
 - **主要语言**：[JavaScript](https://github.com/search?q=language:JavaScript&type=repositories)
-- **开源时间**：2026-04-25
-## 10.现代风格 Linux 发行版:omarchy 43.6k⭐
-![](https://discoverhub.cn/image/product/20260824/c229cee9-6b9c-40da-85ad-3ebb21b62d62.png)
-- **产品地址**：[https://omarchy.org](https://discoverhub.cn/product/detail/01M0RH2DC07R8RXHJYW47G9960)
-- **产品介绍**：一款设计优美、理念鲜明的现代 Linux 发行版，提供完整系统镜像与配套文档，打造简洁好用的桌面 Linux 使用体验。
-- **产品分类**：[[应用软件](https://discoverhub.cn/category/01KH0QH93JS5YA8S2R2AA5HYNC)] [[基础架构](https://discoverhub.cn/category/01KKNGJF79GJRHMG2VY4BSRX4D)] [[操作系统](https://discoverhub.cn/category/01KKXFZX1SQSJM6HPYK0C3D7NW)] [[桌面应用](https://discoverhub.cn/category/01HAXG82J63WF6XXEZCTDD71AP)] 
-- **产品外站**：[[github](https://github.com/basecamp/omarchy)] 
-- **Github地址**：[https://github.com/omacom/omarchy](https://github.com/omacom/omarchy)
-- **Github数据**：star:**43.6k** watch:**215** fork:**5.1k** pr:**6.6k** issue:**5.0k** release:**66**
-- **近期趋势**：周增长: **931**⭐ (+2%)	 月增长: **11.7k**⭐ (+36%)
-- **主要语言**：[Shell](https://github.com/search?q=language:Shell&type=repositories)
-- **开源时间**：2025-06-01
-## 11.跨平台全网检索工具:Agent-Reach 86.2k⭐
-![](https://discoverhub.cn/image/product/20260901/c37eb862-fd1b-4e64-9060-9ae762c03229.png)
-- **产品地址**：[https://github.com/Panniantong/Agent-Reach](https://discoverhub.cn/product/detail/01KTMQDRDQ6RQKM4QZKH6C5QP6)
-- **产品介绍**：赋予AI智能体全网检索能力，可读取、搜索海外社交平台、视频网站以及B站、小红书等国内平台内容，基于命令行运行，无需额外支付API费用。
-- **产品分类**：[[智能爬虫](https://discoverhub.cn/category/01KH3BSD7MGNZVEMBNNMV5QHD1)] [[AI检索](https://discoverhub.cn/category/01KER5HWGFN14BYVQ85W7HXZB4)] [[自主检索](https://discoverhub.cn/category/01KKXES9VKB7HNH34SDE3YJ056)] [[网页采集](https://discoverhub.cn/category/01KKXEWKSZ6D4Q34PSA9T0R9F8)] 
-- **产品外站**：[[github](https://github.com/Panniantong/Agent-Reach)] 
-- **Github地址**：[https://github.com/Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-- **Github数据**：star:**86.2k** watch:**305** fork:**7.6k** pr:**473** issue:**228** release:**7**
-- **近期趋势**：周增长: **1.4k**⭐ (+1%)	 月增长: **10.6k**⭐ (+14%)
-- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2026-02-24
-## 12.轻量化 MoE 模型推理引擎:colibri 38.4k⭐
-![](https://discoverhub.cn/image/product/20260921/63f070cc-cb86-44ad-88ea-967cf681e921.png)
-- **产品地址**：[https://justvugg.github.io/colibri](https://discoverhub.cn/product/detail/01M30M6FXH3P88GGGN1X59XCA0)
-- **产品介绍**：纯 C 编写无依赖，支持磁盘流式加载专家模块，在现有硬件上即可运行前沿 MoE 大模型。
-- **产品分类**：[[数据训练](https://discoverhub.cn/category/01KKNGJF786X80EGGKF8GFHQFA)] [[人工智能](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6V)] [[推理引擎](https://discoverhub.cn/category/01KR58WBFB7J6FBR49GN9T6Z2Q)] [[大语言模型](https://discoverhub.cn/category/01H0KWJ89PQF4DPJE9318CMYP2)] 
-- **产品外站**：[[github](https://github.com/JustVugg/colibri)] 
-- **Github地址**：[https://github.com/JustVugg/colibri](https://github.com/JustVugg/colibri)
-- **Github数据**：star:**38.4k** watch:**308** fork:**4.2k** pr:**1.2k** issue:**511** release:**19**
-- **近期趋势**：周增长: **1.3k**⭐ (+3%)	 月增长: **11.0k**⭐
-- **开源时间**：2026-07-01
-## 13.多类型文件知识图谱技能:graphify 122.4k⭐
-![](https://discoverhub.cn/image/product/20260720/07e55797-24cb-495c-a42e-9f9a03fefa5d.jpg)
-- **产品地址**：[https://graphifylabs.ai/](https://discoverhub.cn/product/detail/01KWZCYMW8GZ2B9ZPSVVJYQ2NQ)
-- **产品介绍**：适配多款AI编码工具的辅助技能，可将代码、数据库脚本、文档、图片、视频等各类文件构建可检索知识图谱，统一整合应用、数据库与基础设施信息。
-- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[基础架构](https://discoverhub.cn/category/01KKNGJF79GJRHMG2VY4BSRX4D)] [[数据管线](https://discoverhub.cn/category/01KR03P2HD91QZXS0SDC66EVJP)] [[技能编排](https://discoverhub.cn/category/01KKXF1CWPJ59X1D1T7AB15RVQ)] 
-- **产品外站**：[[github](https://github.com/Graphify-Labs/graphify)] 
-- **Github地址**：[https://github.com/Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-- **Github数据**：star:**122.4k** watch:**397** fork:**11.8k** pr:**2.0k** issue:**1.8k** release:**218**
-- **近期趋势**： 周增长: **979**⭐	 月增长: **979**⭐
-- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2026-04-03
-## 14.macOS 一体化菜单栏工具集:vorssaint-utils 22.1k⭐
-![](https://discoverhub.cn/image/product/20260826/35e208a9-9d39-4237-a857-1329403a8a4c.png)
-- **产品地址**：[https://vorssaint.com](https://discoverhub.cn/product/detail/01M0XNVPNVKWS1W5SQ8R2DT9CJ)
-- **产品介绍**：免费开源 Mac 菜单栏工具箱，集成音量控制、剪贴板历史、系统监控等功能，本地运行，无订阅无账号。
-- **产品分类**：[[应用软件](https://discoverhub.cn/category/01KH0QH93JS5YA8S2R2AA5HYNC)] [[桌面应用](https://discoverhub.cn/category/01HAXG82J63WF6XXEZCTDD71AP)] [[系统监控](https://discoverhub.cn/category/01H0KWHB74GF7GXGVJ2CCQBAYE)] 
-- **产品外站**：[[github](https://github.com/vorssaintapp/vorssaint-utils)] 
-- **Github地址**：[https://github.com/vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)
-- **Github数据**：star:**22.1k** watch:**34** fork:**871** pr:**1.0k** issue:**1.3k** release:**86**
-- **近期趋势**：周增长: **1.5k**⭐ (+7%)	 月增长: **10.2k**⭐ (+86%)
-- **主要语言**：[Swift](https://github.com/search?q=language:Swift&type=repositories)
-- **开源时间**：2026-06-12
-## 15.免费AI统一网关服务:OmniRoute 71.4k⭐
-![](https://discoverhub.cn/image/product/20260720/37f56f98-48cd-400f-a585-530d18268441.jpg)
-- **产品地址**：[https://omniroute.online](https://discoverhub.cn/product/detail/01KX9PHJ5VSR9WXBQR4WDJ2DD6)
-- **产品介绍**：免费AI中转网关，单一接口对接231+大模型服务商，含50余种免费模型，适配主流编码智能体；双层压缩最高节省95%令牌，具备自动故障降级、MCP/A2A、多模态接口，支持桌面与PWA。
-- **产品分类**：[[AI平台模型](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6W)] [[插件工具](https://discoverhub.cn/category/01KH3HF83WFTXX22AZK4NBXZWY)] [[工作流](https://discoverhub.cn/category/01KH3HZE1SE3TWDV56F7WH47J2)] [[向量数据库](https://discoverhub.cn/category/01KR03P2H6VSW7GJXNYCZVQ07T)] 
-- **产品外站**：[[github](https://github.com/diegosouzapw/OmniRoute)] 
-- **Github地址**：[https://github.com/diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)
-- **Github数据**：star:**71.4k** watch:**405** fork:**10.2k** pr:**9.8k** issue:**4.7k** release:**280**
-- **近期趋势**： 周增长: **721**⭐	 月增长: **721**⭐
-- **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
-- **开源时间**：2026-02-13
-## 16.大模型知识管理平台:WeKnora 31.2k⭐
-![](https://discoverhub.cn/image/product/20260921/e7c258f9-ba59-45e7-b0fb-adb4d764d194.png)
-- **产品地址**：[https://weknora.weixin.qq.com](https://discoverhub.cn/product/detail/01M30M6KQ3GN3D0ZF3F4K94DKM)
-- **产品介绍**：开源大模型知识平台，可将原始文档构建可检索 RAG、自主推理智能体与自动维护的知识库。
-- **产品分类**：[[智能体应用](https://discoverhub.cn/category/01KH3BSD3EK45V17NMYZ57QXBJ)] [[AI检索](https://discoverhub.cn/category/01KER5HWGFN14BYVQ85W7HXZB4)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[RAG](https://discoverhub.cn/category/01KF15ZBSMMY21GSKR1080ZDG9)] 
-- **产品外站**：[[github](https://github.com/Tencent/WeKnora)] 
-- **Github地址**：[https://github.com/Tencent/WeKnora](https://github.com/Tencent/WeKnora)
-- **Github数据**：star:**31.2k** watch:**142** fork:**4.2k** pr:**2.6k** issue:**1.3k** release:**40**
-- **近期趋势**：周增长: **1.9k**⭐ (+6%)	 月增长: **10.2k**⭐ (+48%)
-- **主要语言**：[Go](https://github.com/search?q=language:Go&type=repositories)
-- **开源时间**：2025-07-22
-## 17.AI零基础教学教程:AI-For-Beginners 69.3k⭐
-![](https://discoverhub.cn/image/product/20260706/eb6c7a71-6e68-43ef-a4ac-e96528e68a84.jpg)
-- **产品地址**：[https://github.com/microsoft/AI-For-Beginners](https://discoverhub.cn/product/detail/01KWJGZ2EAQHEGA9NP391WD0DQ)
-- **产品介绍**：微软开源AI入门学习资料，共计24节课程，为期十二周，面向零基础人群系统讲解人工智能相关知识与实操。
-- **产品分类**：[[学习社区](https://discoverhub.cn/category/01KH2STTVY3EQPG7FEF5GG4Z2W)] [[AI平台模型](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6W)] [[在线课程](https://discoverhub.cn/category/01H4YV5TPNWD1S2XAF9VKER728)] [[大语言模型](https://discoverhub.cn/category/01H0KWJ89PQF4DPJE9318CMYP2)] 
-- **产品外站**：[[github](https://github.com/microsoft/AI-For-Beginners)] 
-- **Github地址**：[https://github.com/microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)
-- **Github数据**：star:**69.3k** watch:**660** fork:**13.4k** pr:**497** issue:**200** release:**0**
-- **近期趋势**： 周增长: **388**⭐	 月增长: **2.1k**⭐ (+3%)
-- **主要语言**：[Jupyter Notebook](https://github.com/search?q=language:Jupyter+Notebook&type=repositories)
-- **开源时间**：2021-03-04
-## 18.Clone any viral video with AI agents,Clone any viral video with AI agents:Hypit 17.5k⭐
-![](https://discoverhub.cn/image/product/20260918/f3dac6cb-b387-4b32-8001-d6cc796420e0.png)
-- **产品地址**：[https://hypit.ai](https://discoverhub.cn/product/detail/01M2QT1HJ4E29EAKJQY4MDNB7D)
-- **产品介绍**：Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
-- **产品分类**：[[AI视频](https://discoverhub.cn/category/01KER5E4VJW1D7WMAVNZR9QSEB)] [[通用智能体](https://discoverhub.cn/category/01KH3BSD264EV8SHCJY9S5QMSH)] [[工作流](https://discoverhub.cn/category/01KH3HZE1SE3TWDV56F7WH47J2)] [[媒体工具](https://discoverhub.cn/category/01H0KWHP682NVCRZ258N9PHYZF)] 
-- **产品外站**：[[github](https://github.com/hypit-ai/hypit)] 
-- **Github地址**：[https://github.com/hypit-ai/hypit](https://github.com/hypit-ai/hypit)
-- **Github数据**：star:**17.5k** watch:**33** fork:**2.1k** pr:**290** issue:**69** release:**23**
-- **近期趋势**：周增长: **3.7k**⭐ (+26%)	 月增长: **9.3k**⭐
-- **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
-- **开源时间**：2026-07-30
-## 19.AI智能体开发学习书籍配套资源:ai-agent-book 51.7k⭐
-![](https://discoverhub.cn/image/product/20260725/a903c5d4-887e-49d5-9731-10aa45c7850d.png)
-- **产品地址**：[https://github.com/bojieli/ai-agent-book](https://discoverhub.cn/product/detail/01KY60XC3ZY7BEXTBN1KEXPSRP)
-- **产品介绍**：《深入理解 AI Agent：设计原理与工程实践》开源仓库，包含全书完整正文、可直接编译的PDF文件以及分章节配套实操代码，适合AI智能体开发者学习参考。
-- **产品分类**：[[学习社区](https://discoverhub.cn/category/01KH2STTVY3EQPG7FEF5GG4Z2W)] [[人工智能](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6V)] [[在线课程](https://discoverhub.cn/category/01H4YV5TPNWD1S2XAF9VKER728)] [[大语言模型](https://discoverhub.cn/category/01H0KWJ89PQF4DPJE9318CMYP2)] [[Github](https://discoverhub.cn/category/01KH5V8E31JFV68FMNBW1SYCQV)] [[Github](https://discoverhub.cn/category/01H9FGNM18QM7P54J3HCJNNC7G)] [[学术研究](https://discoverhub.cn/category/01H0KWJ8HTCS8ZH5HBD54CCRP0)] 
-- **产品外站**：[[github](https://github.com/bojieli/ai-agent-book)] 
-- **Github地址**：[https://github.com/bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book)
-- **Github数据**：star:**51.7k** watch:**199** fork:**5.8k** pr:**933** issue:**222** release:**1**
-- **近期趋势**：周增长: **1.7k**⭐ (+3%)	 月增长: **9.2k**⭐ (+21%)
-- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2025-09-09
-## 20.开源AI渗透测试工具:strix 65.6k⭐
-![](https://discoverhub.cn/image/product/20260706/10f85f06-28d6-45a9-bddd-50833936dc0c.png)
-- **产品地址**：[https://strix.ai](https://discoverhub.cn/product/detail/01KWJGZ0KW5DM07TYAQTCD5QYY)
-- **产品介绍**：开源AI驱动渗透测试工具，自动扫描应用程序存在的各类安全漏洞，并给出修复方案，提升应用安全防护能力。
-- **产品分类**：[[监控诊断](https://discoverhub.cn/category/01KH0QH86WSXMATBYQCFA9XXDK)] [[安全防护](https://discoverhub.cn/category/01KKXG5R7WPYAQSVDRQGG5WM6R)] [[自动任务](https://discoverhub.cn/category/01KKXES9VNEHP7GKE1TNWB5EXA)] 
-- **产品外站**：[[github](https://github.com/usestrix/strix)] 
-- **Github地址**：[https://github.com/usestrix/strix](https://github.com/usestrix/strix)
-- **Github数据**：star:**65.6k** watch:**290** fork:**7.2k** pr:**957** issue:**380** release:**29**
-- **近期趋势**：周增长: **1.4k**⭐ (+2%)	 月增长: **7.0k**⭐ (+12%)
-- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2025-08-06
-## 21.逆向渗透安全AI技能包:reverse-skill 38.7k⭐
-![](https://discoverhub.cn/image/product/20260807/67d0576a-e143-4e16-b65f-20bd53cf5757.jpg)
-- **产品地址**：[https://github.com/zhaoxuya520/reverse-skill](https://discoverhub.cn/product/detail/01KYZRWJZ3JG4CTHMHFRJHQ3D1)
-- **产品介绍**：AI安全技能路由包，面向逆向、授权渗透测试，按需拉起工具链，知识库可自我迭代，适配多款AI编码客户端。
-- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[安全工具](https://discoverhub.cn/category/01KH0YHWVN33CX0RNEXSVDW9ZZ)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[安全防护](https://discoverhub.cn/category/01KKXG5R7WPYAQSVDRQGG5WM6R)] 
-- **产品外站**：[[github](https://github.com/zhaoxuya520/reverse-skill)] 
-- **Github地址**：[https://github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
-- **Github数据**：star:**38.7k** watch:**129** fork:**5.4k** pr:**107** issue:**58** release:**1**
-- **近期趋势**：周增长: **1.8k**⭐ (+4%)	 月增长: **9.2k**⭐ (+31%)
-- **主要语言**：[PowerShell](https://github.com/search?q=language:PowerShell&type=repositories)
-- **开源时间**：2026-05-13
-## 22.编码智能体简洁输出技能:i-have-adhd 52.1k⭐
-![](https://discoverhub.cn/image/product/20260901/732abdd8-5f20-4fde-bca7-979a17a3e4ff.png)
-- **产品地址**：[https://github.com/ayghri/i-have-adhd](https://discoverhub.cn/product/detail/01KY60XCQ544FEXDT74J8QMVE3)
-- **产品介绍**：适配编码智能体的专用技能，优化智能体输出逻辑，避免答案冗长掩埋关键信息，输出结构简洁清晰，适配碎片化快速阅读场景。
-- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[技能库](https://discoverhub.cn/category/01KKXF1CWH6Q8D4K3WDXE9SGZQ)] [[编程助手](https://discoverhub.cn/category/01KF164G8S4BGCH5G8Y0GA48P0)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[代码生成](https://discoverhub.cn/category/01KH3CTWNPX255SB5QAQDCHY0C)] 
-- **产品外站**：[[github](https://github.com/ayghri/i-have-adhd)] 
-- **Github地址**：[https://github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
-- **Github数据**：star:**52.1k** watch:**160** fork:**3.0k** pr:**169** issue:**74** release:**0**
-- **近期趋势**：周增长: **1.9k**⭐ (+3%)	 月增长: **27.5k**⭐ (+111%)
-- **开源时间**：2026-05-14
-## 23.设计师工程师AI技能集:skills 41.9k⭐
-![](https://discoverhub.cn/image/product/20260807/e810d1e0-88d0-49ef-b983-7cc65329010f.png)
-- **产品地址**：[https://emilkowal.ski/skill](https://discoverhub.cn/product/detail/01KZ2B9C73ZPV9SNDWMFP8331H)
-- **产品介绍**：专为设计师与工程师打造的AI代理技能集合，丰富AI能力，辅助设计、工程开发各类工作任务。
-- **产品分类**：[[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[人工智能](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6V)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[开发者工具](https://discoverhub.cn/category/01KH3EYBFZQCNH7QCKD46Z31QS)] 
-- **产品外站**：[[github](https://github.com/emilkowalski/skills)] 
-- **Github地址**：[https://github.com/emilkowalski/skills](https://github.com/emilkowalski/skills)
-- **Github数据**：star:**41.9k** watch:**161** fork:**2.4k** pr:**16** issue:**10** release:**0**
-- **近期趋势**：周增长: **1.6k**⭐ (+3%)	 月增长: **9.1k**⭐ (+27%)
-- **开源时间**：2026-03-16
-## 24.AI 水印溯源标记清除工具:watermarks-remover 23.1k⭐
-![](https://discoverhub.cn/image/product/20260816/b18cfdf8-424f-4a08-ad94-97b70c7ce0b4.png)
-- **产品地址**：[https://github.com/guillaumemeyer/watermarks-remover](https://discoverhub.cn/product/detail/01KZYNN91AKM032H9QK1RSK0JZ)
-- **产品介绍**：可清除多厂商 AI 溯源标记，处理文本、图片、文档等多类文件，剥离 C2PA 元数据与各类 AI 生成痕迹。
-- **产品分类**：[[AI图像](https://discoverhub.cn/category/01KER5E4VHNJVY1BK6XB7CBRHX)] [[图像生成](https://discoverhub.cn/category/01H0KWHASJKF2S8N80PDAM3XHJ)] [[文档解析](https://discoverhub.cn/category/01KR03P2HBJJ6GS2NHXVX922TB)] 
-- **产品外站**：[[github](https://github.com/guillaumemeyer/watermarks-remover)] 
-- **Github地址**：[https://github.com/guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover)
-- **Github数据**：star:**23.1k** watch:**107** fork:**2.6k** pr:**242** issue:**112** release:**9**
-- **近期趋势**：周增长: **491**⭐ (+2%)	 月增长: **4.6k**⭐ (+24%)
-- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
-- **开源时间**：2026-08-12
-## 25.Wand增强交互扩展插件:Wand-Enhancer 29.9k⭐
-![](https://discoverhub.cn/image/product/20260807/48de98d6-5f48-499f-83f0-fa2fe6bb6fb7.jpg)
-- **产品地址**：[https://gitlab.com/kitbyte/wand-enhancer](https://discoverhub.cn/product/detail/01KYXTJTF4EZ6VTC0CAHA6YKE1)
-- **产品介绍**：Wand(WeMod)应用高级UX交互扩展，提升软件互操作性，拓展原有软件功能，优化整体使用体验。
-- **产品分类**：[[Github](https://discoverhub.cn/category/01KH5V8E31JFV68FMNBW1SYCQV)] [[Github](https://discoverhub.cn/category/01H9FGNM18QM7P54J3HCJNNC7G)] [[开发者工具](https://discoverhub.cn/category/01KH3EYBFZQCNH7QCKD46Z31QS)] 
-- **产品外站**：[[github](https://github.com/k1tbyte/Wand-Enhancer)] 
-- **Github地址**：[https://github.com/k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer)
-- **Github数据**：star:**29.9k** watch:**148** fork:**76.9k** pr:**91** issue:**153** release:**22**
-- **近期趋势**：周增长: **1.1k**⭐ (+3%)	 月增长: **9.0k**⭐ (+43%)
-- **主要语言**：[C#](https://github.com/search?q=language:C#&type=repositories)
-- **开源时间**：2024-11-18
-## 26.AI前端设计技能库:taste-skill 91.2k⭐
-![](https://discoverhub.cn/image/product/20260608/57ab3f8c-d727-4ab1-9090-83952576bde2.jpg)
-- **产品地址**：[https://tasteskill.dev](https://discoverhub.cn/product/detail/01KTFJMA2X7PCSG5HDCP788WX1)
-- **产品介绍**：适配主流AI编码工具的开源技能合集，内置多套设计规范、视觉模板与校验规则，可优化AI生成效果，产出风格独特、专业美观的前端页面。
-- **产品分类**：[[前端](https://discoverhub.cn/category/01KH0QH8HDVKQWWPV6TJDQ22ZP)] [[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[Vue](https://discoverhub.cn/category/01H0KWHC4HR2G4PD5B4DZD5SV9)] [[编码 Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNS)] 
-- **产品外站**：[[github](https://github.com/Leonxlnx/taste-skill)] 
-- **Github地址**：[https://github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
-- **Github数据**：star:**91.2k** watch:**289** fork:**6.2k** pr:**68** issue:**51** release:**0**
-- **近期趋势**：周增长: **1.9k**⭐ (+2%)	 月增长: **10.2k**⭐ (+12%)
-- **主要语言**：[Shell](https://github.com/search?q=language:Shell&type=repositories)
-- **开源时间**：2026-02-20
-## 27.多服务商大模型统一接入网关:freellmapi 29.6k⭐
+- **开源时间**：2026-10-08
+## 7.多服务商大模型统一接入网关:freellmapi 44.6k⭐
 ![](https://discoverhub.cn/image/product/20260831/e4ac3166-008f-407f-a38f-014f7ec4f90f.png)
 - **产品地址**：[https://freellmapi.co](https://discoverhub.cn/product/detail/01M1AHVFFKH50XJ6G63RF7RXXB)
 - **产品介绍**：集成34家大模型服务商，提供635个免费接口，具备智能路由、故障自动切换，密钥加密，适配OpenAI调用格式。
 - **产品分类**：[[后端](https://discoverhub.cn/category/01KH0QH92089J6HKHC3PJX458M)] [[AI检索](https://discoverhub.cn/category/01KER5HWGFN14BYVQ85W7HXZB4)] [[API](https://discoverhub.cn/category/01KH3EYBJ17K1NKGHFQCX55RPY)] [[Web 应用](https://discoverhub.cn/category/01KH3GEFBCEN506MKGT0X4PT09)] 
 - **产品外站**：[[github](https://github.com/tashfeenahmed/freellmapi)] 
 - **Github地址**：[https://github.com/tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)
-- **Github数据**：star:**29.6k** watch:**145** fork:**4.1k** pr:**942** issue:**399** release:**42**
-- **近期趋势**：周增长: **1.6k**⭐ (+5%)	 月增长: **9.0k**⭐ (+43%)
+- **Github数据**：star:**44.6k** watch:**243** fork:**6.1k** pr:**1.2k** issue:**513** release:**66**
+- **近期趋势**：周增长: **4.4k**⭐ (+10%)	 月增长: **14.4k**⭐
 - **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
 - **开源时间**：2026-04-21
-## 28.自迭代 RLM 智能体:prime-agent 21.4k⭐
-![](https://discoverhub.cn/image/product/20260816/10817613-8e5f-4e55-872a-b808a4a8361f.png)
-- **产品地址**：[https://github.com/PrimeIntellect-ai/prime-agent](https://discoverhub.cn/product/detail/01KZHSNKDM76Z5W53E1GGPXBYE)
-- **产品介绍**：面向编码工作流与长时自主任务的自改进 RLM 智能体，可持续迭代优化能力，完成各类复杂自动化作业。
-- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[自动化工具](https://discoverhub.cn/category/01H5GR5RQG06M3X62S6WRT8TWZ)] 
-- **产品外站**：[[github](https://github.com/PrimeIntellect-ai/prime-agent)] 
-- **Github地址**：[https://github.com/PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)
-- **Github数据**：star:**21.4k** watch:**88** fork:**2.3k** pr:**2.4k** issue:**376** release:**56**
-- **近期趋势**：	 月增长: **2.8k**⭐ (+14%)
+## 8.Rust 开源文字处理工具:wordcraft 16.7k⭐
+![](https://discoverhub.cn/image/product/20261012/9b9d1ec5-799b-4b1d-a95c-c7c8b1e7ee19.png)
+- **产品地址**：[https://getartcraft.com/apps/wordcraft](https://discoverhub.cn/product/detail/01M4M0PXZFNSQ4F7T92BVWTTN8)
+- **产品介绍**：纯 Rust 语言开发开源文字软件，干净独立实现，对标微软 Word，满足文档编辑撰写需求。
+- **产品分类**：[[应用软件](https://discoverhub.cn/category/01KH0QH93JS5YA8S2R2AA5HYNC)] [[桌面应用](https://discoverhub.cn/category/01HAXG82J63WF6XXEZCTDD71AP)] [[Rust](https://discoverhub.cn/category/01H1NDCAQZV6WFK9Q5MRKYS35Q)] 
+- **产品外站**：[[github](https://github.com/storytold/wordcraft)] 
+- **Github地址**：[https://github.com/storytold/wordcraft](https://github.com/storytold/wordcraft)
+- **Github数据**：star:**16.7k** watch:**77** fork:**4.6k** pr:**2.7k** issue:**2.2k** release:**11**
+- **近期趋势**：周增长: **1.0k**⭐ (+6%)	 月增长: **13.6k**⭐
+- **主要语言**：[Rust](https://github.com/search?q=language:Rust&type=repositories)
+- **开源时间**：2026-10-07
+## 9.自建健身训练追踪系统:openGym 17.7k⭐
+![](https://discoverhub.cn/image/product/20261008/ee80977d-85f5-482a-b60a-2947110fbfe0.png)
+- **产品地址**：[https://opengym.duarte-santos.ch](https://discoverhub.cn/product/detail/01M49THX61K2GMN94TEPD06HGD)
+- **产品介绍**：可自建的自重健身记录工具，规划训练、记录组次，监测肌肉疲劳，支持多平台数据导入。
+- **产品分类**：[[办公协作](https://discoverhub.cn/category/01KH0YHWPR7WS5JRHFSKSRNG2N)] [[数据分析](https://discoverhub.cn/category/01KPGAMP6KETS89YKMNEGBPETA)] [[桌面应用](https://discoverhub.cn/category/01HAXG82J63WF6XXEZCTDD71AP)] 
+- **产品外站**：[[github](https://github.com/DuarteSantos8/openGym)] 
+- **Github地址**：[https://github.com/DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)
+- **Github数据**：star:**17.7k** watch:**39** fork:**2.3k** pr:**498** issue:**349** release:**33**
+- **近期趋势**：周增长: **2.5k**⭐ (+16%)	 月增长: **13.6k**⭐
+- **主要语言**：[JavaScript](https://github.com/search?q=language:JavaScript&type=repositories)
+- **开源时间**：2026-07-19
+## 10.DeepSeek 大模型高性能推理框架:DeepInfer 24.5k⭐
+![](https://discoverhub.cn/image/product/20261021/6428c848-c23f-4935-b4cf-5baa3f426b67.png)
+- **产品地址**：[https://github.com/deepseek-ai/DeepInfer](https://discoverhub.cn/product/detail/01M5DRP3BNX3PYFF1PDJ57CAXA)
+- **产品介绍**：专为 DeepSeek 模型打造大规模推理框架，提供高性能推理能力，服务大模型线上部署与批量推理业务场景。
+- **产品分类**：[[人工智能](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6V)] [[数据训练](https://discoverhub.cn/category/01KKNGJF786X80EGGKF8GFHQFA)] [[推理引擎](https://discoverhub.cn/category/01KR58WBFB7J6FBR49GN9T6Z2Q)] [[大语言模型](https://discoverhub.cn/category/01H0KWJ89PQF4DPJE9318CMYP2)] 
+- **产品外站**：[[github](https://github.com/deepseek-ai/DeepInfer)] 
+- **Github地址**：[https://github.com/deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)
+- **Github数据**：star:**24.5k** watch:**60** fork:**3.0k** pr:**224** issue:**0** release:**0**
+- **近期趋势**：周增长: **3.5k**⭐ (+16%)	 月增长: **12.5k**⭐
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2026-10-16
+## 11.终身个性化智能辅导系统:DeepTutor 51.6k⭐
+![](https://discoverhub.cn/image/product/20260816/ee7e3a71-6169-42cc-95ed-ae60977ba86b.png)
+- **产品地址**：[http://arxiv.org/abs/2604.26962](https://discoverhub.cn/product/detail/01KZZQCK3ZG67E1VMY5136FK15)
+- **产品介绍**：DeepTutor 终身个性化辅导方案，论文配套项目，依托 AI 定制学习内容，为学习者提供持续的教学辅导服务。
+- **产品分类**：[[学习社区](https://discoverhub.cn/category/01KH2STTVY3EQPG7FEF5GG4Z2W)] [[人工智能](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6V)] [[在线课程](https://discoverhub.cn/category/01H4YV5TPNWD1S2XAF9VKER728)] [[知识管理](https://discoverhub.cn/category/01KF15ZBXGJ6949N0NEHZRWK05)] 
+- **产品外站**：[[github](https://github.com/HKUDS/DeepTutor)] 
+- **Github地址**：[https://github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)
+- **Github数据**：star:**51.6k** watch:**222** fork:**6.3k** pr:**1.4k** issue:**795** release:**88**
+- **近期趋势**：周增长: **9.3k**⭐ (+22%)	 月增长: **11.1k**⭐
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2025-12-28
+## 12.设计师工程师AI技能集:skills 51.9k⭐
+![](https://discoverhub.cn/image/product/20260807/e810d1e0-88d0-49ef-b983-7cc65329010f.png)
+- **产品地址**：[https://emilkowal.ski/skill](https://discoverhub.cn/product/detail/01KZ2B9C73ZPV9SNDWMFP8331H)
+- **产品介绍**：专为设计师与工程师打造的AI代理技能集合，丰富AI能力，辅助设计、工程开发各类工作任务。
+- **产品分类**：[[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[人工智能](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6V)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[开发者工具](https://discoverhub.cn/category/01KH3EYBFZQCNH7QCKD46Z31QS)] 
+- **产品外站**：[[github](https://github.com/emilkowalski/skills)] 
+- **Github地址**：[https://github.com/emilkowalski/skills](https://github.com/emilkowalski/skills)
+- **Github数据**：star:**51.9k** watch:**193** fork:**3.0k** pr:**17** issue:**22** release:**0**
+- **近期趋势**：周增长: **2.9k**⭐ (+5%)	 月增长: **10.8k**⭐ (+26%)
+- **开源时间**：2026-03-16
+## 13.Clone any viral video with AI agents,Clone any viral video with AI agents:Hypit 26.8k⭐
+![](https://discoverhub.cn/image/product/20260918/f3dac6cb-b387-4b32-8001-d6cc796420e0.png)
+- **产品地址**：[https://hypit.ai](https://discoverhub.cn/product/detail/01M2QT1HJ4E29EAKJQY4MDNB7D)
+- **产品介绍**：Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
+- **产品分类**：[[AI视频](https://discoverhub.cn/category/01KER5E4VJW1D7WMAVNZR9QSEB)] [[通用智能体](https://discoverhub.cn/category/01KH3BSD264EV8SHCJY9S5QMSH)] [[工作流](https://discoverhub.cn/category/01KH3HZE1SE3TWDV56F7WH47J2)] [[媒体工具](https://discoverhub.cn/category/01H0KWHP682NVCRZ258N9PHYZF)] 
+- **产品外站**：[[github](https://github.com/hypit-ai/hypit)] 
+- **Github地址**：[https://github.com/hypit-ai/hypit](https://github.com/hypit-ai/hypit)
+- **Github数据**：star:**26.8k** watch:**53** fork:**3.1k** pr:**348** issue:**86** release:**27**
+- **近期趋势**：周增长: **1.8k**⭐ (+7%)	 月增长: **10.5k**⭐ (+63%)
 - **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
-- **开源时间**：2026-05-08
-## 29.终端多智能体调度工具:herdr 41.4k⭐
-![](https://discoverhub.cn/image/product/20260706/9e9e5640-06e8-4c7a-8168-993e59854c35.png)
-- **产品地址**：[https://herdr.dev](https://discoverhub.cn/product/detail/01KWT8565GAG5N58YGPS4XCBJ7)
-- **产品介绍**：运行在终端内的智能体多路复用工具，可同时管理、切换多个AI智能体会话，简化命令行下多模型操作流程。
-- **产品分类**：[[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[自主智能体](https://discoverhub.cn/category/01KH3BSDDJY6WH9BYW1YQSV2MW)] [[命令行工具](https://discoverhub.cn/category/01H0KWHDZ65HKV6VS6PXFH7Y0D)] [[开发框架](https://discoverhub.cn/category/01KKXEHK4AQVGENN82YH08FHJX)] 
+- **开源时间**：2026-07-30
+## 14.AI 智能体安全私有运行时:OpenShell 20.8k⭐
+![](https://discoverhub.cn/image/product/20261008/526f7c1e-b0a8-460a-ab9b-39b0d1b277ed.png)
+- **产品地址**：[https://docs.nvidia.com/openshell/latest/](https://discoverhub.cn/product/detail/01M3WYJADYWEYAE28QEVEE0X6G)
+- **产品介绍**：OpenShell，为自主 AI 智能体打造安全、注重隐私的运行时，保障智能体执行安全。
+- **产品分类**：[[智能体应用](https://discoverhub.cn/category/01KH3BSD3EK45V17NMYZ57QXBJ)] [[安全工具](https://discoverhub.cn/category/01KH0YHWVN33CX0RNEXSVDW9ZZ)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[安全防护](https://discoverhub.cn/category/01KKXG5R7WPYAQSVDRQGG5WM6R)] 
+- **产品外站**：[[github](https://github.com/NVIDIA/OpenShell)] 
+- **Github地址**：[https://github.com/NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell)
+- **Github数据**：star:**20.8k** watch:**75** fork:**2.0k** pr:**2.8k** issue:**1.8k** release:**103**
+- **近期趋势**：周增长: **2.1k**⭐ (+11%)	 月增长: **10.3k**⭐
+- **主要语言**：[Rust](https://github.com/search?q=language:Rust&type=repositories)
+- **开源时间**：2026-02-25
+## 15.Laya 开发工具库:laya 34.7k⭐
+![](https://discoverhub.cn/image/product/20260921/09c64a01-a72b-48e8-9bc3-7162f28c7eb8.png)
+- **产品地址**：[https://github.com/NandhaKishorM/laya](https://discoverhub.cn/product/detail/01M30GRH18SA2T79MB1P68FAM6)
+- **产品介绍**：开源项目 Laya，提供便捷开发相关能力，可助力开发者快速搭建应用，简化开发流程。
+- **产品分类**：[[后端](https://discoverhub.cn/category/01KH0QH92089J6HKHC3PJX458M)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[API](https://discoverhub.cn/category/01KH3EYBJ17K1NKGHFQCX55RPY)] [[软件开发](https://discoverhub.cn/category/01HEA0TP66CP622JTPCJSHFCGX)] 
+- **产品外站**：[[github](https://github.com/NandhaKishorM/laya)] 
+- **Github地址**：[https://github.com/NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)
+- **Github数据**：star:**34.7k** watch:**120** fork:**3.1k** pr:**1.1k** issue:**208** release:**51**
+- **近期趋势**：周增长: **617**⭐ (+1%)	 月增长: **10.2k**⭐ (+41%)
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2026-09-18
+## 16.macOS 一体化菜单栏工具集:vorssaint-utils 31.2k⭐
+![](https://discoverhub.cn/image/product/20260826/35e208a9-9d39-4237-a857-1329403a8a4c.png)
+- **产品地址**：[https://vorssaint.com](https://discoverhub.cn/product/detail/01M0XNVPNVKWS1W5SQ8R2DT9CJ)
+- **产品介绍**：免费开源 Mac 菜单栏工具箱，集成音量控制、剪贴板历史、系统监控等功能，本地运行，无订阅无账号。
+- **产品分类**：[[应用软件](https://discoverhub.cn/category/01KH0QH93JS5YA8S2R2AA5HYNC)] [[桌面应用](https://discoverhub.cn/category/01HAXG82J63WF6XXEZCTDD71AP)] [[系统监控](https://discoverhub.cn/category/01H0KWHB74GF7GXGVJ2CCQBAYE)] 
+- **产品外站**：[[github](https://github.com/vorssaintapp/vorssaint-utils)] 
+- **Github地址**：[https://github.com/vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)
+- **Github数据**：star:**31.2k** watch:**41** fork:**1.5k** pr:**1.7k** issue:**1.8k** release:**94**
+- **近期趋势**：周增长: **1.7k**⭐ (+5%)	 月增长: **9.9k**⭐ (+46%)
+- **主要语言**：[Swift](https://github.com/search?q=language:Swift&type=repositories)
+- **开源时间**：2026-06-12
+## 17.新一代端到端测试框架:e2e 12.3k⭐
+![](https://discoverhub.cn/image/product/20261008/6bbffb5b-bf75-437f-b1e7-f3e256e277a3.png)
+- **产品地址**：[https://tester.army/e2e](https://discoverhub.cn/product/detail/01M47855V57DFFXDHY0FZGMTEA)
+- **产品介绍**：面向网页与移动端应用的下一代 E2E 测试框架，高效完成应用流程自动化校验。
+- **产品分类**：[[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[测试工具](https://discoverhub.cn/category/01KH413QZR6KHN6ZWSNQ4K8HM7)] [[自动化测试](https://discoverhub.cn/category/01KH415QDH7ZPRD1NCT25E8P13)] [[API](https://discoverhub.cn/category/01KH3EYBJ17K1NKGHFQCX55RPY)] 
+- **产品外站**：[[github](https://github.com/tester-army/e2e)] 
+- **Github地址**：[https://github.com/tester-army/e2e](https://github.com/tester-army/e2e)
+- **Github数据**：star:**12.3k** watch:**25** fork:**640** pr:**1.2k** issue:**224** release:**72**
+- **近期趋势**：周增长: **546**⭐ (+4%)	 月增长: **9.4k**⭐
+- **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
+- **开源时间**：2026-07-22
+## 18.T3代码开发工具集:t3code 32.6k⭐
+![](https://discoverhub.cn/image/product/20260807/f3cf217b-41bc-46ee-85fb-924404119590.jpg)
+- **产品地址**：[https://t3.codes](https://discoverhub.cn/product/detail/01KYXWNG5EEJDWS5JRJP3QX62E)
+- **产品介绍**：面向Web开发者的工具集合，集成开发常用能力，简化项目搭建流程，提升前端项目开发效率。
+- **产品分类**：[[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[前端](https://discoverhub.cn/category/01KH0QH8HDVKQWWPV6TJDQ22ZP)] [[开发者工具](https://discoverhub.cn/category/01KH3EYBFZQCNH7QCKD46Z31QS)] [[UI库](https://discoverhub.cn/category/01H0KWHWSZDBQS09Y340C95BR6)] 
+- **产品外站**：[[github](https://github.com/pingdotgg/t3code)] 
+- **Github地址**：[https://github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+- **Github数据**：star:**32.6k** watch:**88** fork:**8.6k** pr:**18.6k** issue:**6.5k** release:**758**
+- **近期趋势**：周增长: **3.0k**⭐ (+10%)	 月增长: **9.1k**⭐ (+38%)
+- **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
+- **开源时间**：2026-02-09
+## 19.AI 编码智能体上下文优化:context-mode 32.9k⭐
+![](https://discoverhub.cn/image/product/20260527/dff232d7-d32c-414a-b6cc-0b6898b5140f.jpg)
+- **产品地址**：[https://context-mode.com](https://discoverhub.cn/product/detail/01KQ9B6ZCD9NVZHWK8H9P36M61)
+- **产品介绍**：专为 AI 编码智能体优化上下文，沙箱隔离工具输出，可减少 98% token 消耗，适配 12 大主流平台。
+- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[自主智能体](https://discoverhub.cn/category/01KH3BSDDJY6WH9BYW1YQSV2MW)] [[编码 Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNS)] [[工具调用](https://discoverhub.cn/category/01KKXF1CWM6HSHQC2GQ3VJ3D5Q)] 
+- **产品外站**：[[github](https://github.com/mksglu/context-mode)] [[discord](https://discord.gg/DCN9jUgN5v)] 
+- **Github地址**：[https://github.com/mksglu/context-mode](https://github.com/mksglu/context-mode)
+- **Github数据**：star:**32.9k** watch:**110** fork:**2.3k** pr:**0** issue:**0** release:**208**
+- **近期趋势**：周增长: **970**⭐ (+3%)	 月增长: **8.9k**⭐ (+36%)
+- **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
+- **开源时间**：2026-02-23
+## 20.科研工程智能体技能集:claude-scientific-skills 55.4k⭐
+![](https://discoverhub.cn/image/product/20260527/eb2a9bc7-b354-40e3-9de9-ba052bedf6e6.png)
+- **产品地址**：[https://github.com/K-Dense-AI/claude-scientific-skills](https://discoverhub.cn/product/detail/01KQ92V27VNGYEGTAZ27DSPQZY)
+- **产品介绍**：一套适用于研究、科学、工程、分析、金融与写作的即用型 AI 智能体技能集，开箱即用，提升专业领域效率。
+- **产品分类**：[[AI平台模型](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6W)] [[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[技能库](https://discoverhub.cn/category/01KKXF1CWH6Q8D4K3WDXE9SGZQ)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] 
+- **产品外站**：[[github](https://github.com/K-Dense-AI/claude-scientific-skills)] 
+- **Github地址**：[https://github.com/K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+- **Github数据**：star:**55.4k** watch:**208** fork:**4.9k** pr:**245** issue:**98** release:**109**
+- **近期趋势**：周增长: **1.2k**⭐ (+2%)	 月增长: **8.7k**⭐ (+18%)
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2025-10-20
+## 21.知识工作者专用插件库:knowledge-work-plugins 34.0k⭐
+![](https://discoverhub.cn/image/product/20261012/d22fac61-a854-486e-85eb-f7f647920102.png)
+- **产品地址**：[https://github.com/anthropics/knowledge-work-plugins](https://discoverhub.cn/product/detail/01M4PPHKV681934W499AC7KSRW)
+- **产品介绍**：开源插件合集，面向知识从业者，适配 Claude Cowork，丰富办公场景下 AI 扩展能力，助力高效信息处理。
+- **产品分类**：[[插件工具](https://discoverhub.cn/category/01KH3HF83WFTXX22AZK4NBXZWY)] [[办公协作](https://discoverhub.cn/category/01KH0YHWPR7WS5JRHFSKSRNG2N)] [[知识管理](https://discoverhub.cn/category/01KF15ZBXGJ6949N0NEHZRWK05)] [[AI聊天机器人](https://discoverhub.cn/category/01H0KWJ7YS9VNHM72TT2C9QVGS)] 
+- **产品外站**：[[github](https://github.com/anthropics/knowledge-work-plugins)] 
+- **Github地址**：[https://github.com/anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
+- **Github数据**：star:**34.0k** watch:**207** fork:**3.7k** pr:**1.3k** issue:**105** release:**0**
+- **近期趋势**：周增长: **1.9k**⭐ (+5%)	 月增长: **8.4k**⭐ (+32%)
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2026-01-24
+## 22.编码智能体简洁输出技能:i-have-adhd 59.5k⭐
+![](https://discoverhub.cn/image/product/20260901/732abdd8-5f20-4fde-bca7-979a17a3e4ff.png)
+- **产品地址**：[https://github.com/ayghri/i-have-adhd](https://discoverhub.cn/product/detail/01KY60XCQ544FEXDT74J8QMVE3)
+- **产品介绍**：适配编码智能体的专用技能，优化智能体输出逻辑，避免答案冗长掩埋关键信息，输出结构简洁清晰，适配碎片化快速阅读场景。
+- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[技能库](https://discoverhub.cn/category/01KKXF1CWH6Q8D4K3WDXE9SGZQ)] [[编程助手](https://discoverhub.cn/category/01KF164G8S4BGCH5G8Y0GA48P0)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[代码生成](https://discoverhub.cn/category/01KH3CTWNPX255SB5QAQDCHY0C)] 
+- **产品外站**：[[github](https://github.com/ayghri/i-have-adhd)] 
+- **Github地址**：[https://github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
+- **Github数据**：star:**59.5k** watch:**165** fork:**3.5k** pr:**186** issue:**82** release:**1**
+- **近期趋势**：周增长: **1.0k**⭐ (+1%)	 月增长: **8.3k**⭐ (+16%)
+- **开源时间**：2026-05-14
+## 23.Agent 赋能硬件开发:text-to-cad 24.3k⭐
+![](https://discoverhub.cn/image/product/20260722/c0f57bdd-079f-4ee6-84f3-da2d366e3f23.jpg)
+- **产品地址**：[https://www.cadskills.xyz](https://discoverhub.cn/product/detail/01KY4KJ6K1Q82FJ7HEKNQ8AFSX)
+- **产品介绍**：一套面向 AI Coding Agent 的工程化技能框架。它为大模型提供标准化硬件设计能力：自动生成参数化 CAD 源码、几何有效性自检、标准零部件检索、模型切片预览，支持导出 STEP/STL/DXF/GLB 工业模型，同时原生支持 URDF/SRDF/SDF 机器人描述文件构建。整套工作流本地运行，设计源码可追溯、可复现，AI 能够精准迭代修改几何体，打通从自然语言需求到可制造、可仿真硬件模型的完整链路，适用于机械开发、机器人研发、硬件原型自动化设计场景。
+- **产品分类**：[[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[智能体应用](https://discoverhub.cn/category/01KH3BSD3EK45V17NMYZ57QXBJ)] [[机器人应用](https://discoverhub.cn/category/01KKNGJF7B5Y1WWMDD2WRMKDK8)] 
+- **产品外站**：[[github](https://github.com/earthtojake/text-to-cad)] 
+- **Github地址**：[https://github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
+- **Github数据**：star:**24.3k** watch:**104** fork:**2.3k** pr:**639** issue:**92** release:**91**
+- **近期趋势**：周增长: **1.6k**⭐ (+7%)	 月增长: **8.0k**⭐ (+48%)
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2026-04-22
+## 24.混合架构代码审查工具:open-code-review 49.1k⭐
+![](https://discoverhub.cn/image/product/20260725/0650c7ee-7ee7-47bc-9c52-de0270a4114c.png)
+- **产品地址**：[https://open-codereview.ai](https://discoverhub.cn/product/detail/01KYB5PW1C5E9Y05FNMGS5F7PT)
+- **产品介绍**：免费开源代码评审工具，经阿里大规模业务场景验证，采用固定流水线加大模型智能体混合架构，支持精准逐行注释，内置微调安全规则集，可检测空指针、线程安全、XSS、SQL注入等漏洞，兼容OpenAI、Anthropic大模型。
+- **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[代码生成](https://discoverhub.cn/category/01KH3CTWNPX255SB5QAQDCHY0C)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[金融Agent](https://discoverhub.cn/category/01KKXF5MCMJ6A6CFZ0WRJXYGNR)] [[open source](https://discoverhub.cn/category/01KH3FD5M2J19DNBNHNKGCE4CS)] 
+- **产品外站**：[[github](https://github.com/alibaba/open-code-review)] 
+- **Github地址**：[https://github.com/alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+- **Github数据**：star:**49.1k** watch:**140** fork:**3.6k** pr:**1.1k** issue:**567** release:**141**
+- **近期趋势**：周增长: **966**⭐ (+2%)	 月增长: **7.9k**⭐ (+19%)
+- **主要语言**：[Go](https://github.com/search?q=language:Go&type=repositories)
+- **开源时间**：2026-05-18
+## 25.全自动 AI 渗透测试平台:pentagi 32.8k⭐
+![](https://discoverhub.cn/image/product/20261019/870a8a6f-714b-4284-ae2f-3be432edfb24.png)
+- **产品地址**：[https://pentagi.com](https://discoverhub.cn/product/detail/01M58QAMZXXV9YVD5W0V83C36N)
+- **产品介绍**：全自主 AI 代理系统，可执行复杂渗透测试任务，内置大量安全工具，支持多模型、沙箱运行，输出完整测试报告。
+- **产品分类**：[[智能体应用](https://discoverhub.cn/category/01KH3BSD3EK45V17NMYZ57QXBJ)] [[安全工具](https://discoverhub.cn/category/01KH0YHWVN33CX0RNEXSVDW9ZZ)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[安全防护](https://discoverhub.cn/category/01KKXG5R7WPYAQSVDRQGG5WM6R)] 
+- **产品外站**：[[github](https://github.com/vxcontrol/pentagi)] 
+- **Github地址**：[https://github.com/vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
+- **Github数据**：star:**32.8k** watch:**172** fork:**5.1k** pr:**303** issue:**160** release:**10**
+- **近期趋势**：周增长: **643**⭐ (+1%)	 月增长: **7.8k**⭐ (+31%)
+- **主要语言**：[Go](https://github.com/search?q=language:Go&type=repositories)
+- **开源时间**：2025-01-07
+## 26.OpenAI 数学开源项目:math 17.1k⭐
+- **产品地址**：[https://github.com/openai/math](https://discoverhub.cn/product/detail/01M4C9GRDCCZYGH4GVJ5PVZK8V)
+- **产品介绍**：OpenAI 开源数学相关项目，用于大模型数学推理、计算任务的研发与能力验证。
+- **产品分类**：[[人工智能](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6V)] [[学习社区](https://discoverhub.cn/category/01KH2STTVY3EQPG7FEF5GG4Z2W)] [[大语言模型](https://discoverhub.cn/category/01H0KWJ89PQF4DPJE9318CMYP2)] [[学术研究](https://discoverhub.cn/category/01H0KWJ8HTCS8ZH5HBD54CCRP0)] 
+- **产品外站**：[[github](https://github.com/openai/math)] 
+- **Github地址**：[https://github.com/openai/math](https://github.com/openai/math)
+- **Github数据**：star:**17.1k** watch:**399** fork:**1.9k** pr:**4** issue:**0** release:**0**
+- **近期趋势**：周增长: **1.7k**⭐ (+10%)	 月增长: **7.8k**⭐
+- **主要语言**：[Lean](https://github.com/search?q=language:Lean&type=repositories)
+- **开源时间**：2026-10-07
+## 27.轻量化 MoE 模型推理引擎:colibri 45.2k⭐
+![](https://discoverhub.cn/image/product/20260921/63f070cc-cb86-44ad-88ea-967cf681e921.png)
+- **产品地址**：[https://justvugg.github.io/colibri](https://discoverhub.cn/product/detail/01M30M6FXH3P88GGGN1X59XCA0)
+- **产品介绍**：纯 C 编写无依赖，支持磁盘流式加载专家模块，在现有硬件上即可运行前沿 MoE 大模型。
+- **产品分类**：[[数据训练](https://discoverhub.cn/category/01KKNGJF786X80EGGKF8GFHQFA)] [[人工智能](https://discoverhub.cn/category/01KER5E4VN1RDEV009QSZM1R6V)] [[推理引擎](https://discoverhub.cn/category/01KR58WBFB7J6FBR49GN9T6Z2Q)] [[大语言模型](https://discoverhub.cn/category/01H0KWJ89PQF4DPJE9318CMYP2)] 
+- **产品外站**：[[github](https://github.com/JustVugg/colibri)] 
+- **Github地址**：[https://github.com/JustVugg/colibri](https://github.com/JustVugg/colibri)
+- **Github数据**：star:**45.2k** watch:**357** fork:**5.2k** pr:**1.8k** issue:**602** release:**20**
+- **近期趋势**：周增长: **1.6k**⭐ (+3%)	 月增长: **7.5k**⭐ (+20%)
+- **开源时间**：2026-07-01
+## 28.CLI-Anything 57.8k⭐
+- **产品地址**：[https://clianything.cc/](https://discoverhub.cn/product/detail/01M67M34KJ5ERPFZR0SWS3K9TH)
+- **产品介绍**："CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+- **产品外站**：[[github](https://github.com/HKUDS/CLI-Anything)] 
+- **Github地址**：[https://github.com/HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+- **Github数据**：star:**57.8k** watch:**208** fork:**5.2k** pr:**444** issue:**174** release:**3**
+- **近期趋势**：周增长: **1.3k**⭐ (+2%)	 月增长: **7.3k**⭐ (+14%)
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2026-03-08
+## 29.游戏 AI 模组工具:universal-modder 9.2k⭐
+![](https://discoverhub.cn/image/product/20261008/08c18f67-f663-45d7-9511-e840b2c4fbb7.png)
+- **产品地址**：[https://github.com/rehan-remade/universal-modder](https://discoverhub.cn/product/detail/01M3ZDH58VEKN27G8R128N3K4P)
+- **产品介绍**：依托 Claude 实现游戏逆向、素材生成与测试，支持几乎所有 PC 游戏的模组制作与效果展示。
+- **产品分类**：[[智能体应用](https://discoverhub.cn/category/01KH3BSD3EK45V17NMYZ57QXBJ)] [[游戏平台](https://discoverhub.cn/category/01KH3Y7WG8HCJJHSG1RS9CM927)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[经典游戏](https://discoverhub.cn/category/01H0KWJ1ZEYQJ03NMF7PW1E4Z5)] 
+- **产品外站**：[[github](https://github.com/rehan-remade/universal-modder)] 
+- **Github地址**：[https://github.com/rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder)
+- **Github数据**：star:**9.2k** watch:**49** fork:**1.0k** pr:**399** issue:**61** release:**0**
+- **近期趋势**：周增长: **442**⭐ (+5%)	 月增长: **7.1k**⭐
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2026-09-30
+## 30.自托管多用户 AI 助手:Octop 11.4k⭐
+![](https://discoverhub.cn/image/product/20260920/de54b787-761c-462e-8c91-fd35fb65546c.png)
+- **产品地址**：[https://octop.cloud](https://discoverhub.cn/product/detail/01M2VFD20WYNW6FZ28WDM6M1DP)
+- **产品介绍**：支持多用户与多智能体协作，可自建部署，打造专属私有化 AI 助理，满足团队智能办公需求。
+- **产品分类**：[[多智能体协作](https://discoverhub.cn/category/01KH3BSDBXPC419FT7P6PAK6YG)] [[办公协作](https://discoverhub.cn/category/01KH0YHWPR7WS5JRHFSKSRNG2N)] [[智能Agent](https://discoverhub.cn/category/01KKXF5MCHBTDVBKRAJWEHBA2Y)] [[企业服务](https://discoverhub.cn/category/01KPGC95D67V0DBPGRV2KHS000)] 
+- **产品外站**：[[github](https://github.com/TencentCloud/Octop)] 
+- **Github地址**：[https://github.com/TencentCloud/Octop](https://github.com/TencentCloud/Octop)
+- **Github数据**：star:**11.4k** watch:**69** fork:**1.5k** pr:**1.7k** issue:**903** release:**14**
+- **近期趋势**：周增长: **532**⭐ (+4%)	 月增长: **6.4k**⭐ (+130%)
+- **主要语言**：[Python](https://github.com/search?q=language:Python&type=repositories)
+- **开源时间**：2026-07-08
+
+
+---
+## 更多Github开源项目,请关注微信&公众号
+
+<center><span style="color: orangered">欢迎添加微信好友共同学习进步，微信号：open_github</center>
+<br/>
+<center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
+<br/>
+<center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
+V2MW)] [[命令行工具](https://discoverhub.cn/category/01H0KWHDZ65HKV6VS6PXFH7Y0D)] [[开发框架](https://discoverhub.cn/category/01KKXEHK4AQVGENN82YH08FHJX)] 
 - **产品外站**：[[github](https://github.com/ogulcancelik/herdr)] 
 - **Github地址**：[https://github.com/herdrdev/herdr](https://github.com/herdrdev/herdr)
 - **Github数据**：star:**41.4k** watch:**111** fork:**3.2k** pr:**1.0k** issue:**2.3k** release:**93**
